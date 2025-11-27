@@ -7,7 +7,7 @@
     "mongodb-stitch-browser-sdk": "^4.8.0",
     "react": "^16.7.0",
     "react-dom": "^16.7.0",
-    "react-scripts": "^2.1.5",
+    "react-scripts": "^5.0.1",
     "react-tooltip": "^3.9.2",
     "styled-components": "^4.1.3"
   },
